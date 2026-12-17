@@ -1,18 +1,18 @@
-name : Frist workflow lab 
-on: 
+name: First workflow lab
+on:
   workflow_dispatch:
-    input:
+    inputs:
       environment:
-        description: 'choice the environment'
+        description: "choice the environment"
         required: true
-        default: 'prod'
+        default: "prod"
         type: choice
         options:
           - prod
           - dev
 jobs:
   print-env:
-    runs-on: ubuntu-lastest
+    runs-on: ubuntu-latest
     steps:
       - name: Print The Input
-        run:  echo 'The tags are ${{ inputs.environment }}'
+        run: echo 'The tags are ${{ inputs.environment }}'
